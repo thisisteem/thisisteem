@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 160" width="1200" height="160" role="img" aria-labelledby="lrTitle">
+  <title id="lrTitle">LightRemit — cross-border money transfer</title>
+  <defs>
+    <style type="text/css"><![CDATA[
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Cascadia Mono", "JetBrains Mono", "Liberation Mono", "Courier New", monospace; font-synthesis: none; font-weight: 400; }
+    ]]></style>
+    <clipPath id="cardClip">
+      <rect x="0" y="0" width="1200" height="160" rx="22" ry="22"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#cardClip)">
+    <rect width="1200" height="160" fill="#061018"/>
+    <rect x="8" y="8" width="1184" height="144" rx="16" fill="#0B1C2E" stroke="#16344C" stroke-width="1.25"/>
+    <rect x="28" y="28" width="1144" height="104" rx="12" fill="none" stroke="#2DE2F5" stroke-width="1.35" stroke-dasharray="8 6"/>
+
+    <!-- Geometric QR + transfer + wallet (not a real code) -->
+    <g fill="none" stroke="#2DE2F5" stroke-width="1.3">
+      <rect x="56" y="50" width="52" height="52" rx="6"/>
+      <rect x="66" y="60" width="12" height="12"/>
+      <rect x="86" y="60" width="12" height="12"/>
+      <rect x="66" y="80" width="12" height="12"/>
+      <rect x="82" y="76" width="8" height="8" stroke-dasharray="3 2"/>
+      <path d="M120 76 H148" stroke-linecap="round"/>
+      <path d="M138 66 L148 76 L138 86" stroke-linecap="round" stroke-linejoin="round"/>
+      <rect x="160" y="54" width="48" height="44" rx="6"/>
+      <path d="M168 54 C168 46, 200 46, 200 54" />
+    </g>
+
+    <text class="mono" x="228" y="78" font-size="28" fill="#EAF7FF">LightRemit</text>
+    <text class="mono" x="228" y="108" font-size="16" fill="#4EC9F5">Cross-border money transfer</text>
+    <text class="mono" x="1144" y="94" text-anchor="end" font-size="13" fill="#7EA3B8">Flutter</text>
+  </g>
+</svg>
