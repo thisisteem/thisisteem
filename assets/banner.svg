@@ -1,0 +1,167 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="1200" height="360" role="img" aria-labelledby="bannerTitle bannerDesc">
+  <title id="bannerTitle">Chakphet Phachanawan — Flutter / Mobile and Frontend Developer</title>
+  <desc id="bannerDesc">Terminal types flutter run, debug-paint boxes draw, a hot reload wave reveals the name. Open to roles from January 2027.</desc>
+  <defs>
+    <style type="text/css"><![CDATA[
+      .mono {
+        font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Cascadia Mono", "JetBrains Mono", "Liberation Mono", "Courier New", monospace;
+        font-synthesis: none;
+        font-weight: 400;
+      }
+      .prompt-cover { transform: translateX(200px); }
+      .caret { opacity: 0; }
+      .ph { opacity: 0; }
+      .wave { opacity: 0; }
+      .name, .sub, .reload, .stage { opacity: 1; }
+      .widget-outline { stroke-dashoffset: 0; opacity: 0; }
+
+      @media (prefers-reduced-motion: no-preference) {
+        .prompt-cover { animation: uncover 7s steps(14, end) forwards; }
+        .caret { animation: caret 7s step-end forwards; }
+        .widget-outline { animation: drawWidgets 7s cubic-bezier(0.22, 1, 0.36, 1) forwards; }
+        .ph { animation: placeholders 7s ease forwards; }
+        .wave { animation: sweep 7s ease-in-out forwards; }
+        .name { animation: nameIn 7s ease forwards; }
+        .sub { animation: subIn 7s ease forwards; }
+        .reload { animation: reloadIn 7s ease forwards; }
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        .prompt-cover { transform: translateX(200px) !important; animation: none !important; }
+        .caret, .ph, .wave, .widget-outline { opacity: 0 !important; animation: none !important; }
+        .name, .sub, .reload, .stage { opacity: 1 !important; animation: none !important; }
+      }
+
+      @keyframes uncover {
+        0% { transform: translateX(0); }
+        18% { transform: translateX(200px); }
+        100% { transform: translateX(200px); }
+      }
+      @keyframes caret {
+        0%, 17% { opacity: 0; }
+        18%, 20% { opacity: 1; }
+        22% { opacity: 0; }
+        24% { opacity: 1; }
+        26% { opacity: 0; }
+        28% { opacity: 1; }
+        30% { opacity: 0; }
+        32% { opacity: 1; }
+        50%, 100% { opacity: 0; }
+      }
+      @keyframes drawWidgets {
+        0%, 18% { stroke-dashoffset: 1400; opacity: 0; }
+        38% { stroke-dashoffset: 0; opacity: 1; }
+        58% { stroke-dashoffset: 0; opacity: 1; }
+        70%, 100% { stroke-dashoffset: 0; opacity: 0; }
+      }
+      @keyframes placeholders {
+        0%, 20% { opacity: 0; }
+        32% { opacity: 1; }
+        56% { opacity: 1; }
+        68%, 100% { opacity: 0; }
+      }
+      @keyframes sweep {
+        0%, 48% { transform: translateX(-280px); opacity: 0; }
+        54% { opacity: 0.95; }
+        66% { transform: translateX(1180px); opacity: 0.5; }
+        70%, 100% { transform: translateX(1180px); opacity: 0; }
+      }
+      @keyframes nameIn {
+        0%, 54% { opacity: 0; transform: translateY(8px); }
+        68%, 100% { opacity: 1; transform: translateY(0); }
+      }
+      @keyframes subIn {
+        0%, 62% { opacity: 0; transform: translateY(6px); }
+        74%, 100% { opacity: 1; transform: translateY(0); }
+      }
+      @keyframes reloadIn {
+        0%, 74% { opacity: 0; }
+        86%, 100% { opacity: 1; }
+      }
+    ]]></style>
+    <clipPath id="frameClip">
+      <rect x="0" y="0" width="1200" height="360" rx="28" ry="28"/>
+    </clipPath>
+    <clipPath id="promptClip">
+      <rect x="100" y="22" width="200" height="36"/>
+    </clipPath>
+    <clipPath id="stageClip">
+      <rect x="64" y="78" width="1072" height="214" rx="16" ry="16"/>
+    </clipPath>
+    <linearGradient id="waveGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#4EC9F5" stop-opacity="0"/>
+      <stop offset="38%" stop-color="#4EC9F5" stop-opacity="0.12"/>
+      <stop offset="48%" stop-color="#B8F4FF" stop-opacity="0.72"/>
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.85"/>
+      <stop offset="52%" stop-color="#B8F4FF" stop-opacity="0.72"/>
+      <stop offset="62%" stop-color="#4EC9F5" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#4EC9F5" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="panelGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0C1C2E"/>
+      <stop offset="100%" stop-color="#081422"/>
+    </linearGradient>
+    <linearGradient id="barGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0E2236"/>
+      <stop offset="100%" stop-color="#0A1A2C"/>
+    </linearGradient>
+  </defs>
+
+  <g clip-path="url(#frameClip)">
+    <rect width="1200" height="360" fill="#061018"/>
+    <rect x="10" y="10" width="1180" height="340" rx="22" ry="22" fill="url(#panelGrad)" stroke="#16344C" stroke-width="1.25"/>
+
+    <!-- Terminal chrome -->
+    <rect x="10" y="10" width="1180" height="56" fill="url(#barGrad)"/>
+    <rect x="10" y="66" width="1180" height="1" fill="#16344C"/>
+    <circle cx="38" cy="38" r="6" fill="#4EC9F5"/>
+    <circle cx="58" cy="38" r="6" fill="#027DFD"/>
+    <circle cx="78" cy="38" r="6" fill="#7EB6E8"/>
+
+    <g clip-path="url(#promptClip)">
+      <text class="mono" x="104" y="44" font-size="16" fill="#8FCBD9">$</text>
+      <text class="mono" x="120" y="44" font-size="16" fill="#4EC9F5">flutter run</text>
+      <rect class="prompt-cover" x="100" y="22" width="200" height="36" fill="#0E2236"/>
+    </g>
+    <rect class="caret" x="248" y="30" width="8" height="18" rx="1" fill="#4EC9F5"/>
+
+    <text class="mono" x="1088" y="44" text-anchor="end" font-size="13" fill="#5B7E93">lib/main.dart</text>
+
+    <!-- Debug-paint stage (static frame so t=0 is not empty) -->
+    <g class="stage" fill="none" stroke="#2DE2F5" stroke-width="1.5">
+      <rect x="72" y="86" width="1056" height="198" rx="14" ry="14" stroke-dasharray="9 7"/>
+      <path d="M72 108 V86 H94" stroke-width="2.2" stroke-linecap="square"/>
+      <path d="M1128 86 H1106 V108" stroke-width="2.2" stroke-linecap="square"/>
+      <path d="M72 262 V284 H94" stroke-width="2.2" stroke-linecap="square"/>
+      <path d="M1128 262 V284 H1106" stroke-width="2.2" stroke-linecap="square"/>
+    </g>
+    <rect class="stage" x="100" y="79" width="86" height="14" fill="#0A1C2C"/>
+    <text class="mono stage" x="108" y="90" font-size="9" fill="#2DE2F5">DEBUG PAINT</text>
+
+    <!-- Placeholder widgets (pre-reload) -->
+    <g class="ph" fill="#102033" fill-opacity="0.9" stroke="none">
+      <rect x="100" y="108" width="1000" height="40" rx="8"/>
+      <rect x="100" y="164" width="240" height="96" rx="8"/>
+      <rect x="360" y="164" width="740" height="44" rx="8"/>
+      <rect x="360" y="216" width="480" height="44" rx="8"/>
+      <circle cx="120" cy="128" r="10" fill="#1A4A63"/>
+    </g>
+    <g class="widget-outline" fill="none" stroke="#2DE2F5" stroke-width="1.15" stroke-dasharray="6 5">
+      <rect x="100" y="108" width="1000" height="40" rx="8"/>
+      <rect x="100" y="164" width="240" height="96" rx="8"/>
+      <rect x="360" y="164" width="740" height="44" rx="8"/>
+      <rect x="360" y="216" width="480" height="44" rx="8"/>
+    </g>
+
+    <!-- Final identity -->
+    <text class="mono name" x="600" y="176" text-anchor="middle" font-size="42" fill="#EAF7FF" letter-spacing="1.6">Chakphet Phachanawan</text>
+    <text class="mono sub" x="600" y="216" text-anchor="middle" font-size="20" fill="#4EC9F5">Flutter / Mobile &amp; Frontend Developer</text>
+    <text class="mono reload" x="600" y="256" text-anchor="middle" font-size="15" fill="#8FCBD9">Reloaded · open to roles from Jan 2027</text>
+
+    <!-- Hot reload wave -->
+    <g clip-path="url(#stageClip)">
+      <rect class="wave" x="0" y="78" width="300" height="214" fill="url(#waveGrad)"/>
+    </g>
+  </g>
+</svg>
