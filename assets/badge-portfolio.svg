@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 36" width="128" height="36" role="img" aria-label="Portfolio">
+  <defs>
+    <style type="text/css"><![CDATA[
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Cascadia Mono", "JetBrains Mono", "Liberation Mono", "Courier New", monospace; font-synthesis: none; }
+    ]]></style>
+  </defs>
+  <rect x="0.75" y="0.75" width="126.5" height="34.5" rx="8" fill="#0B1C2E" stroke="#2DE2F5" stroke-width="1.5"/>
+  <rect x="12" y="10" width="16" height="14" rx="2" fill="none" stroke="#4EC9F5" stroke-width="1.4"/>
+  <path d="M12 14 H28" fill="none" stroke="#4EC9F5" stroke-width="1.4"/>
+  <circle cx="15.2" cy="12" r="0.9" fill="#4EC9F5"/>
+  <circle cx="18.2" cy="12" r="0.9" fill="#4EC9F5"/>
+  <text class="mono" x="34" y="24" font-size="13" fill="#EAF7FF">Portfolio</text>
+</svg>
